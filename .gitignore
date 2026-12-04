@@ -1,0 +1,8 @@
+# data, outputs, weights, external code and paper assets: not in this repository
+outputs/
+pretrained_checkpoints/
+split/
+sam3/
+asset/
+__pycache__/
+*.pyc
